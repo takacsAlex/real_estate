@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "title": "Villa on Lake Como",
+    "place": "Tremezzina",
+    "region": "Lombardy",
+    "type": "Lakefront villa",
+    "tone": "#1f3b4d",
+    "photo": "images/como-villa.jpg",
+    "tags": [
+      "Private jetty",
+      "Terraced gardens"
+    ],
+    "desc": "A historic lakeside villa with terraced gardens stepping down to the water."
+  },
+  {
+    "id": 2,
+    "title": "Brera Penthouse",
+    "place": "Milan",
+    "region": "Lombardy",
+    "type": "Penthouse",
+    "tone": "#4a3a4f",
+    "photo": "images/milan-penthouse.jpg",
+    "tags": [
+      "Roof terrace",
+      "City views"
+    ],
+    "desc": "A light-filled top-floor residence in the heart of the fashion capital."
+  },
+  {
+    "id": 3,
+    "title": "Lake Garda Lemon House",
+    "place": "Lake Garda",
+    "region": "Lombardy",
+    "type": "Lakeside estate",
+    "tone": "#3b5a52",
+    "photo": "images/garda-estate.jpg",
+    "tags": [
+      "Lake frontage",
+      "Limonaia"
+    ],
+    "desc": "A restored estate with its own lemon house and sweeping lake views."
+  },
+  {
+    "id": 4,
+    "title": "Tuscan Vineyard Estate",
+    "place": "Val d'Orcia",
+    "region": "Tuscany",
+    "type": "Estate & vineyard",
+    "tone": "#5a4636",
+    "photo": "images/tuscany-estate.jpg",
+    "tags": [
+      "Cypress avenue",
+      "Wine cellar"
+    ],
+    "desc": "A stone farmhouse among rolling hills, cypress avenues and working vines."
+  },
+  {
+    "id": 5,
+    "title": "Chianti Castle",
+    "place": "Chianti",
+    "region": "Tuscany",
+    "type": "Castle",
+    "tone": "#6b4f3a",
+    "photo": "images/chianti-castle.jpg",
+    "tags": [
+      "Medieval tower",
+      "Olive groves"
+    ],
+    "desc": "A fortified hilltop castle surrounded by vines and olive groves."
+  },
+  {
+    "id": 6,
+    "title": "Florence Palazzo Apartment",
+    "place": "Florence",
+    "region": "Tuscany",
+    "type": "Palazzo",
+    "tone": "#5e4a3a",
+    "photo": "images/florence-palazzo.jpg",
+    "tags": [
+      "Frescoed ceilings",
+      "Arno views"
+    ],
+    "desc": "A frescoed apartment on the piano nobile of a Renaissance palazzo."
+  },
+  {
+    "id": 7,
+    "title": "Amalfi Coast Villa",
+    "place": "Amalfi",
+    "region": "Campania",
+    "type": "Cliffside villa",
+    "tone": "#2f5a5e",
+    "photo": "images/amalfi-villa.jpg",
+    "tags": [
+      "Sea-view terraces",
+      "Lemon grove"
+    ],
+    "desc": "Sea-view terraces and a lemon grove above the Tyrrhenian."
+  },
+  {
+    "id": 8,
+    "title": "Capri Hideaway",
+    "place": "Capri",
+    "region": "Campania",
+    "type": "Island villa",
+    "tone": "#2b5568",
+    "photo": "images/capri-villa.jpg",
+    "tags": [
+      "Private pool",
+      "Faraglioni views"
+    ],
+    "desc": "A whitewashed villa with pool and views of the Faraglioni rocks."
+  },
+  {
+    "id": 9,
+    "title": "Ravello Garden Villa",
+    "place": "Ravello",
+    "region": "Campania",
+    "type": "Historic villa",
+    "tone": "#3f5a4a",
+    "photo": "images/ravello-villa.jpg",
+    "tags": [
+      "Italian gardens",
+      "Sea horizon"
+    ],
+    "desc": "A terraced villa high above the coast, framed by formal gardens."
+  },
+  {
+    "id": 10,
+    "title": "Grand Canal Palazzo",
+    "place": "Venice",
+    "region": "Veneto",
+    "type": "Palazzo",
+    "tone": "#5e3a3a",
+    "photo": "images/venice-palazzo.jpg",
+    "tags": [
+      "Piano nobile",
+      "Water entrance"
+    ],
+    "desc": "A piano nobile apartment in a Venetian palazzo with its own water entrance."
+  },
+  {
+    "id": 11,
+    "title": "Palladian Villa near Vicenza",
+    "place": "Vicenza",
+    "region": "Veneto",
+    "type": "Historic villa",
+    "tone": "#6a5a42",
+    "photo": "images/vicenza-villa.jpg",
+    "tags": [
+      "Palladian design",
+      "Park"
+    ],
+    "desc": "A classical villa in the Palladian tradition, set in its own parkland."
+  },
+  {
+    "id": 12,
+    "title": "Costa Smeralda Retreat",
+    "place": "Porto Cervo",
+    "region": "Sardinia",
+    "type": "Seafront residence",
+    "tone": "#24505f",
+    "photo": "images/sardinia-retreat.jpg",
+    "tags": [
+      "Private cove",
+      "Infinity pool"
+    ],
+    "desc": "A contemporary seafront home with a private cove and infinity pool."
+  },
+  {
+    "id": 13,
+    "title": "Rome Historic Centre Penthouse",
+    "place": "Rome",
+    "region": "Lazio",
+    "type": "Penthouse",
+    "tone": "#6b4a2e",
+    "photo": "images/rome-penthouse.jpg",
+    "tags": [
+      "Roof terrace",
+      "Historic centre"
+    ],
+    "desc": "A rooftop residence among domes and terracotta, steps from the old city."
+  },
+  {
+    "id": 14,
+    "title": "Portofino Harbour Villa",
+    "place": "Portofino",
+    "region": "Liguria",
+    "type": "Harbour villa",
+    "tone": "#3a4f6b",
+    "photo": "images/portofino-villa.jpg",
+    "tags": [
+      "Harbour view",
+      "Private mooring"
+    ],
+    "desc": "A pastel villa above the harbour with direct access to the water."
+  },
+  {
+    "id": 15,
+    "title": "Cinque Terre Cliff House",
+    "place": "Monterosso",
+    "region": "Liguria",
+    "type": "Coastal house",
+    "tone": "#44607a",
+    "photo": "images/cinque-terre.jpg",
+    "tags": [
+      "Sea terrace",
+      "Vineyard steps"
+    ],
+    "desc": "A pastel house on terraced hillside above the sea."
+  },
+  {
+    "id": 16,
+    "title": "Puglian Masseria",
+    "place": "Valle d'Itria",
+    "region": "Puglia",
+    "type": "Masseria",
+    "tone": "#7a5a3a",
+    "photo": "images/puglia-masseria.jpg",
+    "tags": [
+      "Olive groves",
+      "Trulli annex"
+    ],
+    "desc": "A whitewashed fortified farmhouse among olive groves, with a trulli annex."
+  },
+  {
+    "id": 17,
+    "title": "Langhe Hilltop Estate",
+    "place": "Barolo",
+    "region": "Piedmont",
+    "type": "Hilltop estate",
+    "tone": "#4a3a2e",
+    "photo": "images/langhe-estate.jpg",
+    "tags": [
+      "Vineyards",
+      "Historic cellars"
+    ],
+    "desc": "A hilltop property among the vineyards of Barolo country."
+  },
+  {
+    "id": 18,
+    "title": "Dolomites Chalet",
+    "place": "Val Gardena",
+    "region": "Trentino-Alto Adige",
+    "type": "Alpine chalet",
+    "tone": "#2f4a3e",
+    "photo": "images/dolomites-chalet.jpg",
+    "tags": [
+      "Ski access",
+      "Panoramic views"
+    ],
+    "desc": "A timber and stone chalet with panoramic peaks and ski access."
+  },
+  {
+    "id": 19,
+    "title": "Cortina Mountain Lodge",
+    "place": "Cortina d'Ampezzo",
+    "region": "Veneto",
+    "type": "Alpine lodge",
+    "tone": "#3a4a52",
+    "photo": "images/cortina-lodge.jpg",
+    "tags": [
+      "Spa",
+      "Ski-in"
+    ],
+    "desc": "A refined mountain lodge with a private spa, close to the lifts."
+  },
+  {
+    "id": 20,
+    "title": "Taormina Villa",
+    "place": "Taormina",
+    "region": "Sicily",
+    "type": "Cliffside villa",
+    "tone": "#5a3a2e",
+    "photo": "images/taormina-villa.jpg",
+    "tags": [
+      "Sea views",
+      "Garden terraces"
+    ],
+    "desc": "A villa overlooking the Ionian Sea with Etna on the horizon."
+  }
+]
