@@ -32,15 +32,34 @@ function matches(p) {
 }
 
 function card(p) {
+  const photos = p.photos && p.photos.length ? p.photos : (p.photo ? [p.photo] : []);
   const photo = el("div", { className: "photo" });
   photo.style.setProperty("--tone", p.tone);
   const ph = el("div", { className: "ph", textContent: p.place, "aria-hidden": "true" });
   photo.append(ph);
-  if (p.photo) {
-    const img = el("img", { src: p.photo, alt: p.title + ", " + p.place, loading: "lazy" });
-    img.addEventListener("error", () => img.remove());   // fall back to the coloured block
-    img.addEventListener("load", () => ph.remove());
+  if (photos.length) {
+    let i = 0;
+    const img = el("img", { alt: "", loading: "lazy" });
+    const counter = el("span", { className: "counter" });
+    const show = n => {
+      i = (n + photos.length) % photos.length;
+      img.src = photos[i];
+      img.alt = p.title + ", " + p.place + " (photo " + (i + 1) + " of " + photos.length + ")";
+      counter.textContent = (i + 1) + " / " + photos.length;
+    };
+    img.addEventListener("error", () => img.style.visibility = "hidden");   // coloured block shows through
+    img.addEventListener("load", () => img.style.visibility = "visible");
     photo.prepend(img);
+    show(0);
+    if (photos.length > 1) {
+      const nav = (cls, label, text, d) => {
+        const b = el("button", { type: "button", className: "nav " + cls, textContent: text });
+        b.setAttribute("aria-label", label + " photo of " + p.title);
+        b.addEventListener("click", () => show(i + d));
+        return b;
+      };
+      photo.append(nav("prev", "Previous", "\u2039", -1), nav("next", "Next", "\u203A", 1), counter);
+    }
   }
   photo.append(el("span", { className: "badge", textContent: p.type }));
 
