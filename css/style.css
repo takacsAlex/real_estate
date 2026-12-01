@@ -8,6 +8,13 @@
   --gold: #e3c9a0;
   --forest: #1e3329;
 }
+
+
+.btn:hover {transform: scale(1.1);box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);}
+.btn:active {transform: scale(0.97);}
+.btn:hover {background: var(--accent);}
+
+
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, system-ui, sans-serif; line-height: 1.5; }
 a { color: inherit; }
@@ -26,7 +33,7 @@ header.top nav a { text-decoration: none; font-size: 14px; letter-spacing: .08em
 .hero h1 { font-size: clamp(54px, 9vw, 120px); line-height: .95; margin: 0 0 28px; max-width: 960px; }
 .hero h1 em { font-weight: 400; }
 .hero p.lead { max-width: 600px; font-size: 19px; margin: 0 0 32px; color: #e8e1d2; }
-.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; text-decoration: none; font-weight: 600; font-size: 15px; border: 1px solid var(--gold); }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; text-decoration: none; font-weight: 600; font-size: 15px; border: 1px solid var(--gold); transition: transform 0.2s ease, box-shadow 0.2s ease; }
 .btn.solid { background: var(--gold); color: var(--ink); }
 .hero .btn + .btn { margin-left: 12px; color: var(--paper); font-weight: 500; }
 
