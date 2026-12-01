@@ -6,4 +6,5 @@
      (and allow CORS if it lives on another domain). */
 window.CONFIG = {
   API_URL: "data/properties.json",
+  CONTACT_EMAIL: "info@example.com", // Replace with your real enquiry inbox.
 };
