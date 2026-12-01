@@ -6,12 +6,16 @@
     "region": "Lombardy",
     "type": "Lakefront villa",
     "tone": "#1f3b4d",
-    "photo": "images/como-villa.jpg",
     "tags": [
       "Private jetty",
       "Terraced gardens"
     ],
-    "desc": "A historic lakeside villa with terraced gardens stepping down to the water."
+    "desc": "A historic lakeside villa with terraced gardens stepping down to the water.",
+    "photos": [
+      "images/property-01-1.svg",
+      "images/property-01-2.svg",
+      "images/property-01-3.svg"
+    ]
   },
   {
     "id": 2,
@@ -20,12 +24,16 @@
     "region": "Lombardy",
     "type": "Penthouse",
     "tone": "#4a3a4f",
-    "photo": "images/milan-penthouse.jpg",
     "tags": [
       "Roof terrace",
       "City views"
     ],
-    "desc": "A light-filled top-floor residence in the heart of the fashion capital."
+    "desc": "A light-filled top-floor residence in the heart of the fashion capital.",
+    "photos": [
+      "images/property-02-1.svg",
+      "images/property-02-2.svg",
+      "images/property-02-3.svg"
+    ]
   },
   {
     "id": 3,
@@ -34,12 +42,16 @@
     "region": "Lombardy",
     "type": "Lakeside estate",
     "tone": "#3b5a52",
-    "photo": "images/garda-estate.jpg",
     "tags": [
       "Lake frontage",
       "Limonaia"
     ],
-    "desc": "A restored estate with its own lemon house and sweeping lake views."
+    "desc": "A restored estate with its own lemon house and sweeping lake views.",
+    "photos": [
+      "images/property-03-1.svg",
+      "images/property-03-2.svg",
+      "images/property-03-3.svg"
+    ]
   },
   {
     "id": 4,
@@ -48,12 +60,16 @@
     "region": "Tuscany",
     "type": "Estate & vineyard",
     "tone": "#5a4636",
-    "photo": "images/tuscany-estate.jpg",
     "tags": [
       "Cypress avenue",
       "Wine cellar"
     ],
-    "desc": "A stone farmhouse among rolling hills, cypress avenues and working vines."
+    "desc": "A stone farmhouse among rolling hills, cypress avenues and working vines.",
+    "photos": [
+      "images/property-04-1.svg",
+      "images/property-04-2.svg",
+      "images/property-04-3.svg"
+    ]
   },
   {
     "id": 5,
@@ -62,12 +78,16 @@
     "region": "Tuscany",
     "type": "Castle",
     "tone": "#6b4f3a",
-    "photo": "images/chianti-castle.jpg",
     "tags": [
       "Medieval tower",
       "Olive groves"
     ],
-    "desc": "A fortified hilltop castle surrounded by vines and olive groves."
+    "desc": "A fortified hilltop castle surrounded by vines and olive groves.",
+    "photos": [
+      "images/property-05-1.svg",
+      "images/property-05-2.svg",
+      "images/property-05-3.svg"
+    ]
   },
   {
     "id": 6,
@@ -76,12 +96,16 @@
     "region": "Tuscany",
     "type": "Palazzo",
     "tone": "#5e4a3a",
-    "photo": "images/florence-palazzo.jpg",
     "tags": [
       "Frescoed ceilings",
       "Arno views"
     ],
-    "desc": "A frescoed apartment on the piano nobile of a Renaissance palazzo."
+    "desc": "A frescoed apartment on the piano nobile of a Renaissance palazzo.",
+    "photos": [
+      "images/property-06-1.svg",
+      "images/property-06-2.svg",
+      "images/property-06-3.svg"
+    ]
   },
   {
     "id": 7,
@@ -90,12 +114,16 @@
     "region": "Campania",
     "type": "Cliffside villa",
     "tone": "#2f5a5e",
-    "photo": "images/amalfi-villa.jpg",
     "tags": [
       "Sea-view terraces",
       "Lemon grove"
     ],
-    "desc": "Sea-view terraces and a lemon grove above the Tyrrhenian."
+    "desc": "Sea-view terraces and a lemon grove above the Tyrrhenian.",
+    "photos": [
+      "images/property-07-1.svg",
+      "images/property-07-2.svg",
+      "images/property-07-3.svg"
+    ]
   },
   {
     "id": 8,
@@ -104,12 +132,16 @@
     "region": "Campania",
     "type": "Island villa",
     "tone": "#2b5568",
-    "photo": "images/capri-villa.jpg",
     "tags": [
       "Private pool",
       "Faraglioni views"
     ],
-    "desc": "A whitewashed villa with pool and views of the Faraglioni rocks."
+    "desc": "A whitewashed villa with pool and views of the Faraglioni rocks.",
+    "photos": [
+      "images/property-08-1.svg",
+      "images/property-08-2.svg",
+      "images/property-08-3.svg"
+    ]
   },
   {
     "id": 9,
@@ -118,12 +150,16 @@
     "region": "Campania",
     "type": "Historic villa",
     "tone": "#3f5a4a",
-    "photo": "images/ravello-villa.jpg",
     "tags": [
       "Italian gardens",
       "Sea horizon"
     ],
-    "desc": "A terraced villa high above the coast, framed by formal gardens."
+    "desc": "A terraced villa high above the coast, framed by formal gardens.",
+    "photos": [
+      "images/property-09-1.svg",
+      "images/property-09-2.svg",
+      "images/property-09-3.svg"
+    ]
   },
   {
     "id": 10,
@@ -132,12 +168,16 @@
     "region": "Veneto",
     "type": "Palazzo",
     "tone": "#5e3a3a",
-    "photo": "images/venice-palazzo.jpg",
     "tags": [
       "Piano nobile",
       "Water entrance"
     ],
-    "desc": "A piano nobile apartment in a Venetian palazzo with its own water entrance."
+    "desc": "A piano nobile apartment in a Venetian palazzo with its own water entrance.",
+    "photos": [
+      "images/property-10-1.svg",
+      "images/property-10-2.svg",
+      "images/property-10-3.svg"
+    ]
   },
   {
     "id": 11,
@@ -146,12 +186,16 @@
     "region": "Veneto",
     "type": "Historic villa",
     "tone": "#6a5a42",
-    "photo": "images/vicenza-villa.jpg",
     "tags": [
       "Palladian design",
       "Park"
     ],
-    "desc": "A classical villa in the Palladian tradition, set in its own parkland."
+    "desc": "A classical villa in the Palladian tradition, set in its own parkland.",
+    "photos": [
+      "images/property-11-1.svg",
+      "images/property-11-2.svg",
+      "images/property-11-3.svg"
+    ]
   },
   {
     "id": 12,
@@ -160,12 +204,16 @@
     "region": "Sardinia",
     "type": "Seafront residence",
     "tone": "#24505f",
-    "photo": "images/sardinia-retreat.jpg",
     "tags": [
       "Private cove",
       "Infinity pool"
     ],
-    "desc": "A contemporary seafront home with a private cove and infinity pool."
+    "desc": "A contemporary seafront home with a private cove and infinity pool.",
+    "photos": [
+      "images/property-12-1.svg",
+      "images/property-12-2.svg",
+      "images/property-12-3.svg"
+    ]
   },
   {
     "id": 13,
@@ -174,12 +222,16 @@
     "region": "Lazio",
     "type": "Penthouse",
     "tone": "#6b4a2e",
-    "photo": "images/rome-penthouse.jpg",
     "tags": [
       "Roof terrace",
       "Historic centre"
     ],
-    "desc": "A rooftop residence among domes and terracotta, steps from the old city."
+    "desc": "A rooftop residence among domes and terracotta, steps from the old city.",
+    "photos": [
+      "images/property-13-1.svg",
+      "images/property-13-2.svg",
+      "images/property-13-3.svg"
+    ]
   },
   {
     "id": 14,
@@ -188,12 +240,16 @@
     "region": "Liguria",
     "type": "Harbour villa",
     "tone": "#3a4f6b",
-    "photo": "images/portofino-villa.jpg",
     "tags": [
       "Harbour view",
       "Private mooring"
     ],
-    "desc": "A pastel villa above the harbour with direct access to the water."
+    "desc": "A pastel villa above the harbour with direct access to the water.",
+    "photos": [
+      "images/property-14-1.svg",
+      "images/property-14-2.svg",
+      "images/property-14-3.svg"
+    ]
   },
   {
     "id": 15,
@@ -202,12 +258,16 @@
     "region": "Liguria",
     "type": "Coastal house",
     "tone": "#44607a",
-    "photo": "images/cinque-terre.jpg",
     "tags": [
       "Sea terrace",
       "Vineyard steps"
     ],
-    "desc": "A pastel house on terraced hillside above the sea."
+    "desc": "A pastel house on terraced hillside above the sea.",
+    "photos": [
+      "images/property-15-1.svg",
+      "images/property-15-2.svg",
+      "images/property-15-3.svg"
+    ]
   },
   {
     "id": 16,
@@ -216,12 +276,16 @@
     "region": "Puglia",
     "type": "Masseria",
     "tone": "#7a5a3a",
-    "photo": "images/puglia-masseria.jpg",
     "tags": [
       "Olive groves",
       "Trulli annex"
     ],
-    "desc": "A whitewashed fortified farmhouse among olive groves, with a trulli annex."
+    "desc": "A whitewashed fortified farmhouse among olive groves, with a trulli annex.",
+    "photos": [
+      "images/property-16-1.svg",
+      "images/property-16-2.svg",
+      "images/property-16-3.svg"
+    ]
   },
   {
     "id": 17,
@@ -230,12 +294,16 @@
     "region": "Piedmont",
     "type": "Hilltop estate",
     "tone": "#4a3a2e",
-    "photo": "images/langhe-estate.jpg",
     "tags": [
       "Vineyards",
       "Historic cellars"
     ],
-    "desc": "A hilltop property among the vineyards of Barolo country."
+    "desc": "A hilltop property among the vineyards of Barolo country.",
+    "photos": [
+      "images/property-17-1.svg",
+      "images/property-17-2.svg",
+      "images/property-17-3.svg"
+    ]
   },
   {
     "id": 18,
@@ -244,12 +312,16 @@
     "region": "Trentino-Alto Adige",
     "type": "Alpine chalet",
     "tone": "#2f4a3e",
-    "photo": "images/dolomites-chalet.jpg",
     "tags": [
       "Ski access",
       "Panoramic views"
     ],
-    "desc": "A timber and stone chalet with panoramic peaks and ski access."
+    "desc": "A timber and stone chalet with panoramic peaks and ski access.",
+    "photos": [
+      "images/property-18-1.svg",
+      "images/property-18-2.svg",
+      "images/property-18-3.svg"
+    ]
   },
   {
     "id": 19,
@@ -258,12 +330,16 @@
     "region": "Veneto",
     "type": "Alpine lodge",
     "tone": "#3a4a52",
-    "photo": "images/cortina-lodge.jpg",
     "tags": [
       "Spa",
       "Ski-in"
     ],
-    "desc": "A refined mountain lodge with a private spa, close to the lifts."
+    "desc": "A refined mountain lodge with a private spa, close to the lifts.",
+    "photos": [
+      "images/property-19-1.svg",
+      "images/property-19-2.svg",
+      "images/property-19-3.svg"
+    ]
   },
   {
     "id": 20,
@@ -272,11 +348,15 @@
     "region": "Sicily",
     "type": "Cliffside villa",
     "tone": "#5a3a2e",
-    "photo": "images/taormina-villa.jpg",
     "tags": [
       "Sea views",
       "Garden terraces"
     ],
-    "desc": "A villa overlooking the Ionian Sea with Etna on the horizon."
+    "desc": "A villa overlooking the Ionian Sea with Etna on the horizon.",
+    "photos": [
+      "images/property-20-1.svg",
+      "images/property-20-2.svg",
+      "images/property-20-3.svg"
+    ]
   }
 ]
