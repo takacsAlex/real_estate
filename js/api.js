@@ -1,4 +1,3 @@
-/* Property API client: one place for all data requests. */
 window.api = {
   async getProperties() {
     const res = await fetch(window.CONFIG.API_URL, { headers: { Accept: "application/json" } });
