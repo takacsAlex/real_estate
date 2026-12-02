@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "title": "Villa sul Lago di Como",
+    "place": "Tremezzina",
+    "region": "Lombardia",
+    "type": "Villa sul lago",
+    "tone": "#1f3b4d",
+    "tags": ["Pontile privato", "Giardini a terrazze"],
+    "desc": "Una storica villa sul lago con giardini a terrazze che scendono fino all'acqua.",
+    "photos": [
+      "images/properties/property-01-1.svg",
+      "images/properties/property-01-2.svg",
+      "images/properties/property-01-3.svg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Attico a Brera",
+    "place": "Milano",
+    "region": "Lombardia",
+    "type": "Attico",
+    "tone": "#4a3a4f",
+    "tags": ["Terrazza panoramica", "Vista sulla città"],
+    "desc": "Una residenza luminosa all'ultimo piano nel cuore della capitale della moda.",
+    "photos": [
+      "images/properties/property-02-1.svg",
+      "images/properties/property-02-2.svg",
+      "images/properties/property-02-3.svg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Casa dei Limoni sul Lago di Garda",
+    "place": "Lago di Garda",
+    "region": "Lombardia",
+    "type": "Tenuta sul lago",
+    "tone": "#3b5a52",
+    "tags": ["Fronte lago", "Limonaia"],
+    "desc": "Una tenuta restaurata con limonaia propria e ampia vista sul lago.",
+    "photos": [
+      "images/properties/property-03-1.svg",
+      "images/properties/property-03-2.svg",
+      "images/properties/property-03-3.svg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Tenuta con Vigneto in Toscana",
+    "place": "Val d'Orcia",
+    "region": "Toscana",
+    "type": "Tenuta e vigneto",
+    "tone": "#5a4636",
+    "tags": ["Viale di cipressi", "Cantina"],
+    "desc": "Un casale in pietra tra dolci colline, viali di cipressi e vigne in produzione.",
+    "photos": [
+      "images/properties/property-04-1.svg",
+      "images/properties/property-04-2.svg",
+      "images/properties/property-04-3.svg"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Castello nel Chianti",
+    "place": "Chianti",
+    "region": "Toscana",
+    "type": "Castello",
+    "tone": "#6b4f3a",
+    "tags": ["Torre medievale", "Uliveti"],
+    "desc": "Un castello fortificato in cima a una collina, circondato da vigneti e uliveti.",
+    "photos": [
+      "images/properties/property-05-1.svg",
+      "images/properties/property-05-2.svg",
+      "images/properties/property-05-3.svg"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Appartamento in Palazzo a Firenze",
+    "place": "Firenze",
+    "region": "Toscana",
+    "type": "Palazzo",
+    "tone": "#5e4a3a",
+    "tags": ["Soffitti affrescati", "Vista sull'Arno"],
+    "desc": "Un appartamento affrescato al piano nobile di un palazzo rinascimentale.",
+    "photos": [
+      "images/properties/property-06-1.svg",
+      "images/properties/property-06-2.svg",
+      "images/properties/property-06-3.svg"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Villa sulla Costiera Amalfitana",
+    "place": "Amalfi",
+    "region": "Campania",
+    "type": "Villa a picco sul mare",
+    "tone": "#2f5a5e",
+    "tags": ["Terrazze con vista mare", "Limoneto"],
+    "desc": "Terrazze con vista mare e un limoneto affacciati sul Tirreno.",
+    "photos": [
+      "images/properties/property-07-1.svg",
+      "images/properties/property-07-2.svg",
+      "images/properties/property-07-3.svg"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Rifugio a Capri",
+    "place": "Capri",
+    "region": "Campania",
+    "type": "Villa sull'isola",
+    "tone": "#2b5568",
+    "tags": ["Piscina privata", "Vista sui Faraglioni"],
+    "desc": "Una villa imbiancata a calce con piscina e vista sui Faraglioni.",
+    "photos": [
+      "images/properties/property-08-1.svg",
+      "images/properties/property-08-2.svg",
+      "images/properties/property-08-3.svg"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Villa con Giardino a Ravello",
+    "place": "Ravello",
+    "region": "Campania",
+    "type": "Villa storica",
+    "tone": "#3f5a4a",
+    "tags": ["Giardini all'italiana", "Orizzonte sul mare"],
+    "desc": "Una villa a terrazze alta sopra la costa, incorniciata da giardini formali.",
+    "photos": [
+      "images/properties/property-09-1.svg",
+      "images/properties/property-09-2.svg",
+      "images/properties/property-09-3.svg"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Palazzo sul Canal Grande",
+    "place": "Venezia",
+    "region": "Veneto",
+    "type": "Palazzo",
+    "tone": "#5e3a3a",
+    "tags": ["Piano nobile", "Ingresso sull'acqua"],
+    "desc": "Un appartamento al piano nobile in un palazzo veneziano con ingresso sull'acqua.",
+    "photos": [
+      "images/properties/property-10-1.svg",
+      "images/properties/property-10-2.svg",
+      "images/properties/property-10-3.svg"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Villa Palladiana presso Vicenza",
+    "place": "Vicenza",
+    "region": "Veneto",
+    "type": "Villa storica",
+    "tone": "#6a5a42",
+    "tags": ["Architettura palladiana", "Parco"],
+    "desc": "Una villa classica di tradizione palladiana, immersa nel proprio parco.",
+    "photos": [
+      "images/properties/property-11-1.svg",
+      "images/properties/property-11-2.svg",
+      "images/properties/property-11-3.svg"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Rifugio in Costa Smeralda",
+    "place": "Porto Cervo",
+    "region": "Sardegna",
+    "type": "Residenza sul mare",
+    "tone": "#24505f",
+    "tags": ["Cala privata", "Piscina a sfioro"],
+    "desc": "Una casa contemporanea sul mare con cala privata e piscina a sfioro.",
+    "photos": [
+      "images/properties/property-12-1.svg",
+      "images/properties/property-12-2.svg",
+      "images/properties/property-12-3.svg"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Attico nel Centro Storico di Roma",
+    "place": "Roma",
+    "region": "Lazio",
+    "type": "Attico",
+    "tone": "#6b4a2e",
+    "tags": ["Terrazza panoramica", "Centro storico"],
+    "desc": "Una residenza sul tetto tra cupole e terracotta, a pochi passi dalla città antica.",
+    "photos": [
+      "images/properties/property-13-1.svg",
+      "images/properties/property-13-2.svg",
+      "images/properties/property-13-3.svg"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Villa sul Porto di Portofino",
+    "place": "Portofino",
+    "region": "Liguria",
+    "type": "Villa sul porto",
+    "tone": "#3a4f6b",
+    "tags": ["Vista sul porto", "Ormeggio privato"],
+    "desc": "Una villa color pastello sopra il porto, con accesso diretto all'acqua.",
+    "photos": [
+      "images/properties/property-14-1.svg",
+      "images/properties/property-14-2.svg",
+      "images/properties/property-14-3.svg"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Casa a picco sulle Cinque Terre",
+    "place": "Monterosso",
+    "region": "Liguria",
+    "type": "Casa sulla costa",
+    "tone": "#44607a",
+    "tags": ["Terrazza sul mare", "Gradini tra le vigne"],
+    "desc": "Una casa color pastello sui terrazzamenti collinari sopra il mare.",
+    "photos": [
+      "images/properties/property-15-1.svg",
+      "images/properties/property-15-2.svg",
+      "images/properties/property-15-3.svg"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Masseria Pugliese",
+    "place": "Valle d'Itria",
+    "region": "Puglia",
+    "type": "Masseria",
+    "tone": "#7a5a3a",
+    "tags": ["Uliveti", "Annesso con trulli"],
+    "desc": "Una masseria fortificata imbiancata a calce tra uliveti, con annesso a trulli.",
+    "photos": [
+      "images/properties/property-16-1.svg",
+      "images/properties/property-16-2.svg",
+      "images/properties/property-16-3.svg"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Tenuta sulle Colline delle Langhe",
+    "place": "Barolo",
+    "region": "Piemonte",
+    "type": "Tenuta in collina",
+    "tone": "#4a3a2e",
+    "tags": ["Vigneti", "Cantine storiche"],
+    "desc": "Una proprietà in collina tra i vigneti della terra del Barolo.",
+    "photos": [
+      "images/properties/property-17-1.svg",
+      "images/properties/property-17-2.svg",
+      "images/properties/property-17-3.svg"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Chalet nelle Dolomiti",
+    "place": "Val Gardena",
+    "region": "Trentino-Alto Adige",
+    "type": "Chalet alpino",
+    "tone": "#2f4a3e",
+    "tags": ["Accesso alle piste", "Vista panoramica"],
+    "desc": "Uno chalet in legno e pietra con vista panoramica sulle vette e accesso alle piste.",
+    "photos": [
+      "images/properties/property-18-1.svg",
+      "images/properties/property-18-2.svg",
+      "images/properties/property-18-3.svg"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Lodge di Montagna a Cortina",
+    "place": "Cortina d'Ampezzo",
+    "region": "Veneto",
+    "type": "Lodge alpino",
+    "tone": "#3a4a52",
+    "tags": ["Spa", "Ski-in"],
+    "desc": "Un raffinato lodge di montagna con spa privata, vicino agli impianti di risalita.",
+    "photos": [
+      "images/properties/property-19-1.svg",
+      "images/properties/property-19-2.svg",
+      "images/properties/property-19-3.svg"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Villa a Taormina",
+    "place": "Taormina",
+    "region": "Sicilia",
+    "type": "Villa a picco sul mare",
+    "tone": "#5a3a2e",
+    "tags": ["Vista mare", "Giardini a terrazze"],
+    "desc": "Una villa affacciata sul Mar Ionio, con l'Etna all'orizzonte.",
+    "photos": [
+      "images/properties/property-20-1.svg",
+      "images/properties/property-20-2.svg",
+      "images/properties/property-20-3.svg"
+    ]
+  }
+]

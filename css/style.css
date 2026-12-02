@@ -168,7 +168,27 @@ footer.site { padding: 28px 0; font-size: 13px; color: var(--muted); }
 #contact .submit-btn:hover { background: #d7b989; transform: translateY(-1px); }
 #contact .submit-btn span { font-size: 18px; }
 .form-status { flex: 1; min-width: 180px; margin: 0; color: #77766f; font-size: 11px; }
-.form-status.is-error { color: #9c342b; }
+
+.lang_selecter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.lang_selecter button{
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 5px;
+  margin: 5px;
+}
+#current_lang {
+  background-color: #203029;
+}
 
 @media (max-width: 760px) {
   #contact.contact-section { padding: 76px 0 80px; }

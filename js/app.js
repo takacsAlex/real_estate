@@ -91,3 +91,12 @@ search.addEventListener("input", e => { state.query = e.target.value; renderGrid
 api.getProperties()
   .then(data => { PROPERTIES = data; renderChips(); renderGrid(); })
   .catch(() => { count.textContent = "Could not load properties."; });
+
+function setLang(lang) {
+  window.CONFIG.API_URL = `data/properties-${lang}.json`; 
+  api.getProperties()
+    .then(data => { PROPERTIES = data; renderChips(); renderGrid(); })
+    .catch(console.error);
+  document.getElementById("current_lang").id = "";
+  document.querySelector(`.${lang}`).id = "current_lang";
+}
