@@ -66,11 +66,11 @@ function card(p) {
   const tags = el("ul", { className: "tags" }, p.tags.map(t => el("li", { textContent: t })));
   const foot = el("footer", {}, [
     el("span", { textContent: "Price on request" }),
-    el("a", { href: "#contact", textContent: "Enquire →" })
+    el("a", { href: "property.html?id=" + encodeURIComponent(p.id), textContent: "View details →" })
   ]);
   const body = el("div", { className: "body" }, [
     el("p", { className: "region", textContent: p.region }),
-    el("h3", { className: "serif", textContent: p.title }),
+    el("h3", { className: "serif" }, [el("a", { href: "property.html?id=" + encodeURIComponent(p.id), textContent: p.title })]),
     el("p", { className: "desc", textContent: p.desc }),
     tags,
     foot
