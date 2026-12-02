@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Property | Casa Aurea</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/property.css">
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand serif" href="index.html">Casa Aurea</a>
+      <nav aria-label="Primary">
+        <a href="index.html#residences">Residences</a>
+        <a href="#enquiry">Enquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p id="status" class="wrap status" role="status">Loading property...</p>
+
+    <article id="property" class="wrap" hidden>
+
+      <a class="back" href="index.html#residences">&larr; All residences</a>
+
+      <section class="titlebar">
+        <div>
+          <p class="eyebrow" id="p-region"></p>
+          <h1 class="serif" id="p-title"></h1>
+          <p class="place" id="p-place"></p>
+        </div>
+        <span class="badge-type" id="p-type"></span>
+      </section>
+
+      <section class="gallery" aria-label="Photos">
+        <div class="stage" id="stage">
+          <img id="g-main" alt="">
+          <div class="ph serif" id="g-ph" aria-hidden="true"></div>
+          <button type="button" class="nav prev" id="g-prev" aria-label="Previous photo">&lsaquo;</button>
+          <button type="button" class="nav next" id="g-next" aria-label="Next photo">&rsaquo;</button>
+          <span class="counter" id="g-count"></span>
+        </div>
+        <ul class="thumbs" id="g-thumbs"></ul>
+      </section>
+
+      <div class="columns">
+        <section class="main-col">
+          <h2 class="serif">About this property</h2>
+          <p class="lead" id="p-desc"></p>
+          <ul class="tags" id="p-tags"></ul>
+        </section>
+
+        <aside class="side" id="enquiry" aria-label="Enquiry">
+          <div class="side-card">
+            <p class="eyebrow">Private enquiry</p>
+            <h2 class="serif">Request details or a viewing</h2>
+            <p class="price-note">Price on request</p>
+            <a class="btn solid" href="mailto:info@example.com">Email us</a>
+          </div>
+        </aside>
+      </div>
+
+      <section class="similar">
+        <h2 class="serif">More in <span id="s-region"></span></h2>
+        <div class="similar-grid" id="p-similar"></div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">Sample listings.</div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/property.js"></script>
+</body>
+</html>
